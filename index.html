@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundo dos Sons</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <h1>🌈 Mundo dos Sons</h1>
+        <p>Vamos descobrir novos sons?</p>
+    </header>
+
+    <main>
+
+        <section class="boas-vindas">
+            <h2>Olá, amiguinho! 🧸</h2>
+            <p>Escolha o que você quer aprender!</p>
+        </section>
+
+        <section class="categoria">
+            <h2>🔤 Vamos aprender as vogais?</h2>
+
+            <div class="container-botoes" id="vogais">
+
+                <button class="botao vogal" data-som="A">
+                    <span>🍎</span>
+                    <strong>A</strong>
+                </button>
+
+                <button class="botao vogal" data-som="E">
+                    <span>🐘</span>
+                    <strong>E</strong>
+                </button>
+
+                <button class="botao vogal" data-som="I">
+                    <span>🏝️</span>
+                    <strong>I</strong>
+                </button>
+
+                <button class="botao vogal" data-som="O">
+                    <span>🐻</span>
+                    <strong>O</strong>
+                </button>
+
+                <button class="botao vogal" data-som="U">
+                    <span>🍇</span>
+                    <strong>U</strong>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="categoria">
+            <h2>🐾 Vamos ouvir os animais?</h2>
+
+            <div class="container-botoes" id="animais">
+
+                <button class="botao animal" data-som="cachorro">
+                    <span>🐶</span>
+                    <strong>Cachorro</strong>
+                </button>
+
+                <button class="botao animal" data-som="gato">
+                    <span>🐱</span>
+                    <strong>Gato</strong>
+                </button>
+
+                <button class="botao animal" data-som="vaca">
+                    <span>🐮</span>
+                    <strong>Vaca</strong>
+                </button>
+
+                <button class="botao animal" data-som="pato">
+                    <span>🦆</span>
+                    <strong>Pato</strong>
+                </button>
+
+                <button class="botao animal" data-som="leao">
+                    <span>🦁</span>
+                    <strong>Leão</strong>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="mensagem" aria-live="polite">
+            <h2 id="mensagemTexto">
+                Toque em uma figura para ouvir! 🎵
+            </h2>
+
+            <button id="botaoOuvir" class="botao-ouvir">
+                🔊 Ouvir novamente
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>💖 Aprender é uma aventura!</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+    background: #fff8e8;
+    color: #4b3b58;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background: linear-gradient(135deg, #8ee3f5, #b8a5ff);
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 6px solid #ffffff;
+}
+
+.cabecalho h1 {
+    font-size: 35px;
+    color: #ffffff;
+    text-shadow: 2px 3px #8b70d6;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+/* CONTEÚDO */
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.boas-vindas {
+    background: #ffe0ed;
+    padding: 25px;
+    text-align: center;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 0 #f5b8d0;
+}
+
+.boas-vindas h2 {
+    color: #d65c91;
+    margin-bottom: 10px;
+}
+
+/* CATEGORIAS */
+
+.categoria {
+    background: white;
+    padding: 20px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 0 #e9dff5;
+}
+
+.categoria h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+/* BOTÕES */
+
+.container-botoes {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.botao {
+    border: 3px solid white;
+    border-radius: 20px;
+    padding: 15px 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: inherit;
+    font-size: 16px;
+    color: #4b3b58;
+    transition: transform 0.2s, box-shadow 0.2s;
+    min-height: 120px;
+}
+
+.botao span {
+    font-size: 42px;
+}
+
+.vogal {
+    background: #e6dcff;
+    box-shadow: 0 5px 0 #b8a5ff;
+}
+
+.animal {
+    background: #d8f6e8;
+    box-shadow: 0 5px 0 #a2dfc2;
+}
+
+.botao:hover {
+    transform: translateY(-4px);
+}
+
+.botao:active {
+    transform: scale(0.95);
+}
+
+.botao:focus-visible {
+    outline: 4px solid #4b3b58;
+    outline-offset: 3px;
+}
+
+/* MENSAGEM */
+
+.mensagem {
+    background: #fff0b8;
+    text-align: center;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 0 #f1d67c;
+}
+
+.mensagem h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.botao-ouvir {
+    background: #ff9f68;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-ouvir:hover {
+    background: #f78648;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8b70d6;
+    font-size: 18px;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .cabecalho h1 {
+        font-size: 27px;
+    }
+
+    .container-botoes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categoria h2 {
+        font-size: 19px;
+    }
+
+    .botao {
+        min-height: 110px;
+    }
+}
+
+/* REDUZIR ANIMAÇÕES QUANDO PREFERIDO */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
